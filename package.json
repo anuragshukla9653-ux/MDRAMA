@@ -1,0 +1,11 @@
+{
+  "name": "smart-medicine-reminder-health-system",
+  "version": "1.0.0",
+  "description": "Smart Medicine Reminder and Health Monitoring System (MERN Stack)",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "start": "node server/src/server.js",
+    "build": "npm run build --prefix client"
+  }
+}
