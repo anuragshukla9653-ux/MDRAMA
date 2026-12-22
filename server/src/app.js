@@ -14,6 +14,15 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// Root route for deployment checks and browser visits.
+app.get('/', (req, res) => {
+  res.json({
+    status: 'OK',
+    message: 'Smart Medicine & Health System Backend API',
+    healthcheck: '/api/healthcheck'
+  });
+});
+
 // API Status Route
 app.get('/api/healthcheck', (req, res) => {
   res.json({
